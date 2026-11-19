@@ -4,6 +4,7 @@
 # 
 # Translators:
 # Rihards Priedītis <rprieditis@gmail.com>, 2009
+# Rihards Priedītis <rprieditis@gmail.com>, 2007,2009,2026
 # Rihards Prieditis <rprieditis@inbox.lv>, 2007
 msgid ""
 msgstr ""
@@ -11,7 +12,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2025-07-18 11:03+0200\n"
 "PO-Revision-Date: 2013-07-03 18:37+0000\n"
-"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>, 2009\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>, 2007,2009,2026\n"
 "Language-Team: Latvian (http://app.transifex.com/xfce/xfce-apps/language/lv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -26,7 +27,7 @@ msgstr "Vārdnīca"
 
 #: panel-plugin/xfce4-dict-plugin.desktop.in:6
 msgid "A plugin to query different dictionaries."
-msgstr "Spraudnis, lai vaicātu dažādām vārdnīcām."
+msgstr "Spraudnis vaicājumiem dažādām vārdnīcām."
 
 #: panel-plugin/xfce4-dict-plugin.c:238 panel-plugin/xfce4-dict-plugin.c:412
 #: src/xfce4-dict.c:200 lib/spell.c:242 lib/gui.c:544
@@ -56,15 +57,15 @@ msgstr "Pareizrakstības pārbaudītājs"
 
 #: panel-plugin/xfce4-dict-plugin.c:402 lib/prefs.c:731
 msgid "LLM"
-msgstr ""
+msgstr "LLM"
 
 #: src/xfce4-dict.c:53
 msgid "Search the given text using a Dict server(RFC 2229)"
-msgstr "Meklēt doto vārdu izmantojot Dict serveri (RFC 2229)"
+msgstr "Meklēt doto tekstu, izmantojot Dict serveri (RFC 2229)"
 
 #: src/xfce4-dict.c:54
 msgid "Search the given text using a web-based search engine"
-msgstr "Meklēt doto tekstu izmantojot tīmekļa-bāzes meklēšanas dzinēju"
+msgstr "Meklēt doto tekstu, izmantojot tīmekļa meklētājprogrammu"
 
 #: src/xfce4-dict.c:55
 msgid "Check the given text with a spell checker"
@@ -72,19 +73,19 @@ msgstr "Pārbaudīt doto tekstu ar pareizrakstības pārbaudītāju"
 
 #: src/xfce4-dict.c:56
 msgid "Generate the definition of the given text with a large language model"
-msgstr ""
+msgstr "Ģenerēt dotā teksta definīciju ar lielo valodas modeli"
 
 #: src/xfce4-dict.c:57
 msgid "Start stand-alone application even if the panel plugin is loaded"
-msgstr "Palaist lietotni pat ja paneļa spraudnis ir ielādēts"
+msgstr "Startēt patstāvīgu lietotni arī tad, ja paneļa spraudnis ir ielādēts"
 
 #: src/xfce4-dict.c:58
 msgid "Grabs the PRIMARY selection content and uses it as search text"
-msgstr "Paķer PRIMĀRO atlasi saturam un izmanto to kā meklēšanas tekstu"
+msgstr "Paņem PRIMĀRĀS atlases saturu un izmanto to kā meklēšanas tekstu"
 
 #: src/xfce4-dict.c:59
 msgid "Be verbose"
-msgstr "Būt detalizētam"
+msgstr "Izvērsta izvade"
 
 #: src/xfce4-dict.c:60
 msgid "Show version information"
@@ -97,7 +98,7 @@ msgstr "[TEKSTS]"
 #: src/xfce4-dict.c:149
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr "Lūdzu ziņojiet par kļūdām uz <%s>."
+msgstr "Lūdzu, ziņojiet par kļūdām <%s>."
 
 #: src/xfce4-dict.desktop.in:6
 msgid "Dictionary Client"
@@ -105,49 +106,49 @@ msgstr "Vārdnīcu klients"
 
 #: src/xfce4-dict.desktop.in:7
 msgid "A client program to query different dictionaries"
-msgstr ""
+msgstr "Klienta programma vaicājumiem dažādām vārdnīcām"
 
 #: lib/spell.c:74
 msgid "Spell Checker Results:"
-msgstr "Pareizrakstības pārbaudītāja resultāti:"
+msgstr "Pareizrakstības pārbaudītāja rezultāti:"
 
 #: lib/spell.c:100
 #, c-format
 msgid "%d suggestion found."
 msgid_plural "%d suggestions found."
-msgstr[0] "%d ierosinājumi atrasti."
-msgstr[1] "%d definīcija(as) atrasta(as)."
-msgstr[2] "%d definīcija(as) atrasta(as)."
+msgstr[0] "Atrasts %d ieteikums."
+msgstr[1] "Atrasti %d ieteikumi."
+msgstr[2] "Atrasts %d ieteikumu."
 
 #: lib/spell.c:104
 #, c-format
 msgid "Suggestions for \"%s\" (%s):"
-msgstr "Ierosinājumi priekš \"%s\" (%s):"
+msgstr "Ieteikumi vārdam „%s” (%s):"
 
 #: lib/spell.c:121
 #, c-format
 msgid "\"%s\" is spelled correctly (%s)."
-msgstr "\"%s\" ir sintaktiski pareizs (%s)."
+msgstr "„%s” ir uzrakstīts pareizi (%s)."
 
 #: lib/spell.c:133
 #, c-format
 msgid "No suggestions could be found for \"%s\" (%s)."
-msgstr "Netika atrasti nekādi ierosinājumi priekš \"%s\" (%s)."
+msgstr "Vārdam „%s” (%s) netika atrasts neviens ieteikums."
 
 #. translation hint:
 #. * Error while executing <spell command, e.g. "aspell"> (<error message>)
 #: lib/spell.c:163
 #, c-format
 msgid "Error while executing \"%s\" (%s)."
-msgstr "Kļūda izpildot \"%s\" (%s)."
+msgstr "Kļūda, izpildot „%s” (%s)."
 
 #: lib/spell.c:201
 msgid "Please set the spell check command in the preferences dialog."
-msgstr "Lūdzu uzstādiet pareizrakstības pārbaudes komandu uzstādījumu logā."
+msgstr "Lūdzu, iestatiet pareizrakstības pārbaudes komandu iestatījumu dialoglodziņā."
 
 #: lib/spell.c:207
 msgid "Invalid input"
-msgstr "Nederīgs ievads"
+msgstr "Nederīga ievade"
 
 #: lib/spell.c:246
 #, c-format
@@ -164,15 +165,15 @@ msgstr "_Atsākt"
 
 #: lib/speedreader.c:249 lib/speedreader.c:698
 msgid "S_top"
-msgstr ""
+msgstr "_Apturēt"
 
 #: lib/speedreader.c:257
 msgid "Running"
-msgstr "Skrien"
+msgstr "Darbojas"
 
 #: lib/speedreader.c:260
 msgid "Finished"
-msgstr "Pabeidzis"
+msgstr "Pabeigts"
 
 #: lib/speedreader.c:261
 msgid "_Back"
@@ -180,50 +181,50 @@ msgstr "_Atpakaļ"
 
 #: lib/speedreader.c:269
 msgid "Speed Reader"
-msgstr "Ātruma lasītājs"
+msgstr "Ātrlasītājs"
 
 #: lib/speedreader.c:370
 msgid "You must enter a text."
-msgstr "Jums jāievada teksts."
+msgstr "Jāievada teksts."
 
 #: lib/speedreader.c:527
 msgid "Choose a file to load"
-msgstr "Izvēlaties failu, kuru ielādēt"
+msgstr "Izvēlieties ielādējamo failu"
 
 #: lib/speedreader.c:530
 msgid "_Cancel"
-msgstr ""
+msgstr "A_tcelt"
 
 #: lib/speedreader.c:531
 msgid "_Open"
-msgstr ""
+msgstr "_Atvērt"
 
 #: lib/speedreader.c:556
 #, c-format
 msgid "The file '%s' could not be loaded."
-msgstr "Fails \"%s\" netika ielādēts."
+msgstr "Failu „%s” neizdevās ielādēt."
 
 #: lib/speedreader.c:582
 #, c-format
 msgid "(display %d word at a time)"
 msgid_plural "(display %d words at a time)"
-msgstr[0] "(attēlo %d vārdus)"
-msgstr[1] "(attēlo %d vārdu)"
-msgstr[2] "(attēlo %d vārdus)"
+msgstr[0] "(rādīt pa %d vārdam)"
+msgstr[1] "(rādīt pa %d vārdiem)"
+msgstr[2] "(rādīt pa %d vārdiem)"
 
 #: lib/speedreader.c:606
 msgid ""
 "This is an easy speed reading utility to help train you to read faster. It "
 "does this by flashing words at a rapid rate on the screen."
-msgstr "Šī ir viegla ātruma lasīšanas programmiņa, lai palīdzetu trenēties ātrlasīšanā. Tā strāda zibinot vārdus lielā ātrumā uz ekrāna."
+msgstr "Šī ir vienkārša ātrlasīšanas utilīta, kas palīdz iemācīties lasīt ātrāk. Tā to dara, ekrānā strauji pazibinot vārdus."
 
 #: lib/speedreader.c:611
 msgid "_Words per Minute:"
-msgstr "Vārdi minutē:"
+msgstr "_Vārdi minūtē:"
 
 #: lib/speedreader.c:618
 msgid "_Mark Paragraphs"
-msgstr "Atzī_mēt paragrāfu"
+msgstr "Atzī_mēt rindkopas"
 
 #: lib/speedreader.c:625
 msgid "Word _Grouping:"
@@ -238,7 +239,7 @@ msgid ""
 "Enter some text here you would like to read.\n"
 "\n"
 "Be relaxed and make yourself comfortable, then press Start to begin speed reading."
-msgstr "Ievadiet kaut kādu tekstu, kuru vēlaties lasīt.\n\nAtslābinieties un ērti iekārtojaties, tad nospiediet Sākt, lai sāktu ātruma lasīšanu."
+msgstr "Ievadiet šeit tekstu, ko vēlaties lasīt.\n\nAtslābinieties, iekārtojieties ērti un tad nospiediet „Sākt”, lai sāktu ātrlasīšanu."
 
 #: lib/speedreader.c:676
 msgid "Load the contents of a file"
@@ -247,7 +248,7 @@ msgstr "Ielādēt faila saturu"
 #: lib/speedreader.c:681
 msgid ""
 "Clear the contents of the text field and paste the contents of the clipboard"
-msgstr ""
+msgstr "Notīrīt teksta lauka saturu un ielīmēt starpliktuves saturu"
 
 #: lib/speedreader.c:685
 msgid "Clear the contents of the text field"
@@ -260,19 +261,19 @@ msgstr "_Sākt"
 #: lib/speedreader.c:699 lib/dictd.c:726 lib/gui.c:733 lib/gui.c:842
 #: lib/prefs.c:302
 msgid "_Close"
-msgstr "Ai_zvērt"
+msgstr "_Aizvērt"
 
 #: lib/common.c:195
 msgid "The search URL is empty. Please check your preferences."
-msgstr "Meklēšanas URL ir tukšs. Lūdzu pārbaudiet uzstādījumus."
+msgstr "Meklēšanas URL ir tukšs. Lūdzu, pārbaudiet iestatījumus."
 
 #: lib/common.c:201
 msgid "Browser could not be opened. Please check your preferences."
-msgstr "Pārlūks nav atverams. Lūdzu pārbaudiet uzstādījumus."
+msgstr "Neizdevās atvērt pārlūku. Lūdzu, pārbaudiet iestatījumus."
 
 #: lib/common.c:245
 msgid "Invalid non-UTF8 input"
-msgstr "Nederīgs ne-UTF8 ievads"
+msgstr "Nederīga ievade, kas nav UTF-8"
 
 #: lib/common.c:626
 msgid "Error"
@@ -287,7 +288,7 @@ msgstr "brīdinājums"
 #: lib/dictd.c:341
 #, c-format
 msgid "Search \"%s\" using \"%s\""
-msgstr "Meklēt \"%s\" izmantojot \"%s\""
+msgstr "Meklēt „%s”, izmantojot „%s”"
 
 #: lib/dictd.c:348
 msgid "Web Search:"
@@ -296,7 +297,7 @@ msgstr "Tīmekļa meklēšana:"
 #: lib/dictd.c:371 lib/dictd.c:679 lib/dictd.c:688 lib/dictd.c:777
 #: lib/dictd.c:786
 msgid "Could not connect to server."
-msgstr "Nevarēju savienoties ar serveri."
+msgstr "Neizdevās savienoties ar serveri."
 
 #: lib/dictd.c:377
 msgid "The server is not ready."
@@ -304,42 +305,42 @@ msgstr "Serveris nav gatavs."
 
 #: lib/dictd.c:384
 msgid "Invalid dictionary specified. Please check your preferences."
-msgstr "Norādīta nederīga vārdnīca. Lūdzu pārbaudiet uzstādījumus."
+msgstr "Norādīta nederīga vārdnīca. Lūdzu, pārbaudiet iestatījumus."
 
 #: lib/dictd.c:392 lib/dictd.c:432 lib/dictd.c:811
 msgid "Unknown error while querying the server."
-msgstr ""
+msgstr "Vaicājot serveri, radās nezināma kļūda."
 
 #: lib/dictd.c:407
 msgid "Dictionary Results:"
-msgstr "Vārdnīcas resultāti:"
+msgstr "Vārdnīcas rezultāti:"
 
 #: lib/dictd.c:410
 #, c-format
 msgid "No matches could be found for \"%s\"."
-msgstr "Nekas netika atrasts uz \"%s\"."
+msgstr "Vārdam „%s” netika atrasta neviena atbilsme."
 
 #: lib/dictd.c:437
 #, c-format
 msgid "%d definition found."
 msgid_plural "%d definitions found."
-msgstr[0] "%d definīcija atrasta."
-msgstr[1] "%d definīcija(as) atrasta(as)."
-msgstr[2] "%d definīcija(as) atrasta(as)."
+msgstr[0] "Atrasta %d definīcija."
+msgstr[1] "Atrastas %d definīcijas."
+msgstr[2] "Atrasts %d definīciju."
 
 #: lib/dictd.c:650
 #, c-format
 msgid "Querying %s..."
-msgstr "Vaicā %s...."
+msgstr "Vaicā %s..."
 
 #: lib/dictd.c:709
 msgid "An error occurred while querying server information."
-msgstr ""
+msgstr "Vaicājot servera informāciju, radās kļūda."
 
 #: lib/dictd.c:722
 #, c-format
 msgid "Server Information for \"%s\""
-msgstr "Servera informācija priekš \"%s\""
+msgstr "Servera „%s” informācija"
 
 #: lib/dictd.c:806
 msgid "The server doesn't offer any databases."
@@ -347,7 +348,7 @@ msgstr "Serveris nepiedāvā nevienu datubāzi."
 
 #: lib/gui.c:364
 msgid "Copy Link"
-msgstr ""
+msgstr "Kopēt saiti"
 
 #: lib/gui.c:374
 msgid "Search"
@@ -355,7 +356,7 @@ msgstr "Meklēt"
 
 #: lib/gui.c:595
 msgid "F_ind"
-msgstr ""
+msgstr "_Meklēt"
 
 #. File Menu
 #: lib/gui.c:697
@@ -364,15 +365,15 @@ msgstr "_Fails"
 
 #: lib/gui.c:704 lib/gui.c:830
 msgid "Speed _Reader"
-msgstr "Āt_ruma lasītajs"
+msgstr "Āt_rlasītājs"
 
 #: lib/gui.c:719
 msgid "_Preferences"
-msgstr ""
+msgstr "_Iestatījumi"
 
 #: lib/gui.c:733 lib/gui.c:842
 msgid "_Quit"
-msgstr "I_ziet"
+msgstr "_Iziet"
 
 #. Help Menu
 #: lib/gui.c:743
@@ -381,7 +382,7 @@ msgstr "_Palīdzība"
 
 #: lib/gui.c:750
 msgid "About"
-msgstr ""
+msgstr "Par"
 
 #: lib/gui.c:854
 msgid "Search with:"
@@ -401,15 +402,15 @@ msgstr "_Pareizrakstības pārbaudītājs"
 
 #: lib/gui.c:881
 msgid "_LLM"
-msgstr ""
+msgstr "_LLM"
 
 #: lib/gui.c:1022
 msgid "A client program to query different dictionaries."
-msgstr "Klienta programma, lai vaicātu dažādas vārdnīcas."
+msgstr "Klienta programma vaicājumiem dažādām vārdnīcām."
 
 #: lib/gui.c:1026
 msgid "translator-credits"
-msgstr "Rihards Priedītis"
+msgstr "Rihards Priedītis <rprieditis@gmail.com>"
 
 #: lib/gui.c:1029
 msgid "Xfce4 Dictionary"
@@ -417,27 +418,27 @@ msgstr "Xfce4 vārdnīca"
 
 #: lib/prefs.c:53
 msgid "dict.leo.org - German <-> English"
-msgstr "dict.leo.org - Vācu <-> Angļu"
+msgstr "dict.leo.org - vācu <-> angļu"
 
 #: lib/prefs.c:54
 msgid "dict.leo.org - German <-> French"
-msgstr "dict.leo.org - Vācu <-> Franču"
+msgstr "dict.leo.org - vācu <-> franču"
 
 #: lib/prefs.c:55
 msgid "dict.leo.org - German <-> Spanish"
-msgstr "dict.leo.org - Vācu <-> Spāņu"
+msgstr "dict.leo.org - vācu <-> spāņu"
 
 #: lib/prefs.c:56
 msgid "dict.leo.org - German <-> Italian"
-msgstr "dict.leo.org - Vācu <-> Itāļu"
+msgstr "dict.leo.org - vācu <-> itāļu"
 
 #: lib/prefs.c:57
 msgid "dict.leo.org - German <-> Chinese"
-msgstr "dict.leo.org - Vācu <-> Ķīniešu"
+msgstr "dict.leo.org - vācu <-> ķīniešu"
 
 #: lib/prefs.c:58
 msgid "dict.cc - Dictionary"
-msgstr ""
+msgstr "dict.cc - vārdnīca"
 
 #: lib/prefs.c:59
 msgid "Dictionary.com"
@@ -449,11 +450,11 @@ msgstr "TheFreeDictionary.com"
 
 #: lib/prefs.c:61
 msgid "Wikipedia, the free encyclopedia (EN)"
-msgstr "Wikipedia, brīvā enciklopēdija (Angliski)"
+msgstr "Wikipedia, brīvā enciklopēdija (angļu)"
 
 #: lib/prefs.c:62
 msgid "Wiktionary, the free dictionary (EN)"
-msgstr "Wiktionary, brīvā vārdnīca (Angliski)"
+msgstr "Wiktionary, brīvā vārdnīca (angļu)"
 
 #: lib/prefs.c:63
 msgid "Merriam-Webster Online Dictionary"
@@ -465,15 +466,15 @@ msgstr "Notīrīt"
 
 #: lib/prefs.c:103
 msgid "You have chosen an invalid dictionary."
-msgstr "Jūs esat izvēlējies nederīgu vārdnīcu."
+msgstr "Izvēlēta nederīga vārdnīca."
 
 #: lib/prefs.c:332
 msgid "General"
-msgstr "Vispārēji"
+msgstr "Vispārīgi"
 
 #: lib/prefs.c:334
 msgid "<b>Default search method:</b>"
-msgstr "<b>Noklusēta meklēšanas metode:</b>"
+msgstr "<b>Noklusējuma meklēšanas metode:</b>"
 
 #: lib/prefs.c:363
 msgid "Last used method"
@@ -489,15 +490,15 @@ msgstr "Saites:"
 
 #: lib/prefs.c:378
 msgid "Phonetics:"
-msgstr "Fonētikas: "
+msgstr "Fonētika:"
 
 #: lib/prefs.c:379
 msgid "Spelled correctly:"
-msgstr "Sintakse pareiza:"
+msgstr "Uzrakstīts pareizi:"
 
 #: lib/prefs.c:380
 msgid "Spelled incorrectly:"
-msgstr "Sintakse nav pareiza:"
+msgstr "Uzrakstīts nepareizi:"
 
 #: lib/prefs.c:431
 msgid "<b>Panel Text Field:</b>"
@@ -529,11 +530,11 @@ msgstr "Vārdnīca:"
 
 #: lib/prefs.c:511
 msgid "* (use all)"
-msgstr "* (izmanto visu)"
+msgstr "* (izmantot visas)"
 
 #: lib/prefs.c:513
 msgid "! (use all, stop after first match)"
-msgstr "! (izmantot visu, apstāties pie pirmā rezultāta)"
+msgstr "! (izmantot visas, apstāties pie pirmās atbilsmes)"
 
 #: lib/prefs.c:594
 msgid "<b>Web search URL:</b>"
@@ -547,7 +548,7 @@ msgstr "URL:"
 msgid ""
 "Enter the URL of a web site which offers translation or dictionary services."
 " Use {word} as placeholder for the searched word."
-msgstr "Ievadiet URL uz mājas lapu, kura piedāvā tulkošanas pakalpojumus. Izmantojiet {word}, kā aizvietotāju meklējamajam vārdam."
+msgstr "Ievadiet tādas tīmekļa vietnes URL, kas piedāvā tulkošanas vai vārdnīcas pakalpojumus. Kā vietturi meklējamajam vārdam izmantojiet {word}."
 
 #: lib/prefs.c:640
 msgid "Spell Check Program:"
@@ -557,7 +558,7 @@ msgstr "Pareizrakstības pārbaudes programma:"
 msgid ""
 "<i>The spell check program can be 'enchant-2', 'aspell', 'ispell' or any other spell check program which is compatible to the ispell command.\n"
 "The icon shows whether the entered command exists.</i>"
-msgstr ""
+msgstr "<i>Pareizrakstības pārbaudes programma var būt „enchant-2”, „aspell”, „ispell” vai jebkura cita ar komandu ispell saderīga pareizrakstības pārbaudes programma.\nIkona rāda, vai ievadītā komanda eksistē.</i>"
 
 #: lib/prefs.c:734
 #, c-format
@@ -566,18 +567,18 @@ msgid ""
 "HTTPS is not supported.\n"
 "Services like ChatGPT or Gemini are not supported, and there are no plans to add support.\n"
 "The prompt must include a %s placeholder where the search term will be inserted."
-msgstr ""
+msgstr "Darbojas ar Ollama vai jebkuru pakalpojumu, kas realizē tās HTTP API.\nHTTPS netiek atbalstīts.\nTādi pakalpojumi kā ChatGPT vai Gemini netiek atbalstīti, un to atbalstu pievienot nav plānots.\nUzvednē jābūt vietturim %s, kurā tiks ievietots meklējamais termins."
 
 #. model
 #: lib/prefs.c:763
 msgid "Model:"
-msgstr ""
+msgstr "Modelis:"
 
 #. prompt
 #: lib/prefs.c:773
 msgid "Prompt:"
-msgstr ""
+msgstr "Uzvedne:"
 
 #: lib/prefs.c:792
 msgid "Reset"
-msgstr ""
+msgstr "Atiestatīt"
