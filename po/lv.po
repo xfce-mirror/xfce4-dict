@@ -189,7 +189,7 @@ msgstr "Jāievada teksts."
 
 #: lib/speedreader.c:527
 msgid "Choose a file to load"
-msgstr "Izvēlieties ielādējamo failu"
+msgstr "Izvēlieties ielādējamo datni"
 
 #: lib/speedreader.c:530
 msgid "_Cancel"
@@ -202,7 +202,7 @@ msgstr "_Atvērt"
 #: lib/speedreader.c:556
 #, c-format
 msgid "The file '%s' could not be loaded."
-msgstr "Failu „%s” neizdevās ielādēt."
+msgstr "Datni „%s” neizdevās ielādēt."
 
 #: lib/speedreader.c:582
 #, c-format
@@ -243,7 +243,7 @@ msgstr "Ievadiet šeit tekstu, ko vēlaties lasīt.\n\nAtslābinieties, iekārto
 
 #: lib/speedreader.c:676
 msgid "Load the contents of a file"
-msgstr "Ielādēt faila saturu"
+msgstr "Ielādēt datnes saturu"
 
 #: lib/speedreader.c:681
 msgid ""
@@ -361,7 +361,7 @@ msgstr "_Meklēt"
 #. File Menu
 #: lib/gui.c:697
 msgid "_File"
-msgstr "_Fails"
+msgstr "_Datne"
 
 #: lib/gui.c:704 lib/gui.c:830
 msgid "Speed _Reader"
