@@ -187,7 +187,7 @@ msgstr "Vi devas entajpu tekston."
 
 #: lib/speedreader.c:527
 msgid "Choose a file to load"
-msgstr ""
+msgstr "Elektu ŝargotan dosieron"
 
 #: lib/speedreader.c:530
 msgid "_Cancel"
@@ -200,7 +200,7 @@ msgstr "_Malfermi"
 #: lib/speedreader.c:556
 #, c-format
 msgid "The file '%s' could not be loaded."
-msgstr ""
+msgstr "La dosiero \"%s\" ne eblis esti ŝargita."
 
 #: lib/speedreader.c:582
 #, c-format
@@ -217,11 +217,11 @@ msgstr ""
 
 #: lib/speedreader.c:611
 msgid "_Words per Minute:"
-msgstr ""
+msgstr "_Vortoj minute:"
 
 #: lib/speedreader.c:618
 msgid "_Mark Paragraphs"
-msgstr ""
+msgstr "_Marki paragrafojn"
 
 #: lib/speedreader.c:625
 msgid "Word _Grouping:"
@@ -229,7 +229,7 @@ msgstr ""
 
 #: lib/speedreader.c:642
 msgid "_Font Size:"
-msgstr ""
+msgstr "_Tipara grando:"
 
 #: lib/speedreader.c:663
 msgid ""
@@ -240,20 +240,20 @@ msgstr ""
 
 #: lib/speedreader.c:676
 msgid "Load the contents of a file"
-msgstr ""
+msgstr "Ŝargi la enhavon de dosiero"
 
 #: lib/speedreader.c:681
 msgid ""
 "Clear the contents of the text field and paste the contents of the clipboard"
-msgstr ""
+msgstr "Viŝi la enhavon de la tekstokampo kaj alglui la enhavon de la tondujo"
 
 #: lib/speedreader.c:685
 msgid "Clear the contents of the text field"
-msgstr ""
+msgstr "Viŝi la enhavon de la tekstokampo"
 
 #: lib/speedreader.c:697
 msgid "_Start"
-msgstr ""
+msgstr "_Komenci"
 
 #: lib/speedreader.c:699 lib/dictd.c:726 lib/gui.c:733 lib/gui.c:842
 #: lib/prefs.c:302
@@ -262,11 +262,11 @@ msgstr "_Fermi"
 
 #: lib/common.c:195
 msgid "The search URL is empty. Please check your preferences."
-msgstr ""
+msgstr "La serĉa URL malplenas. Bonvolu kontroli viajn preferojn."
 
 #: lib/common.c:201
 msgid "Browser could not be opened. Please check your preferences."
-msgstr ""
+msgstr "Retumilo ne eblis esti malfermita. Bonvolu kontroli viajn preferojn."
 
 #: lib/common.c:245
 msgid "Invalid non-UTF8 input"
@@ -289,20 +289,20 @@ msgstr "Serĉi \"%s\" per \"%s\""
 
 #: lib/dictd.c:348
 msgid "Web Search:"
-msgstr ""
+msgstr "Reta serĉo:"
 
 #: lib/dictd.c:371 lib/dictd.c:679 lib/dictd.c:688 lib/dictd.c:777
 #: lib/dictd.c:786
 msgid "Could not connect to server."
-msgstr ""
+msgstr "Ne eblis konekti al la servilo."
 
 #: lib/dictd.c:377
 msgid "The server is not ready."
-msgstr ""
+msgstr "La servilo ne pretas."
 
 #: lib/dictd.c:384
 msgid "Invalid dictionary specified. Please check your preferences."
-msgstr ""
+msgstr "Nevalida retumilo difinita. Bonvolu kontroli viajn preferojn."
 
 #: lib/dictd.c:392 lib/dictd.c:432 lib/dictd.c:811
 msgid "Unknown error while querying the server."
@@ -310,24 +310,24 @@ msgstr ""
 
 #: lib/dictd.c:407
 msgid "Dictionary Results:"
-msgstr ""
+msgstr "Vortaraj rezultoj:"
 
 #: lib/dictd.c:410
 #, c-format
 msgid "No matches could be found for \"%s\"."
-msgstr ""
+msgstr "Neniuj kongruoj eblis esti trovitaj por \"%s\"."
 
 #: lib/dictd.c:437
 #, c-format
 msgid "%d definition found."
 msgid_plural "%d definitions found."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d difino trovita."
+msgstr[1] "%d difinoj trovitaj."
 
 #: lib/dictd.c:650
 #, c-format
 msgid "Querying %s..."
-msgstr ""
+msgstr "Traserĉo de %s..."
 
 #: lib/dictd.c:709
 msgid "An error occurred while querying server information."
