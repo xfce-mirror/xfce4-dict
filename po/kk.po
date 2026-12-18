@@ -25,7 +25,7 @@ msgstr "Сөздік"
 
 #: panel-plugin/xfce4-dict-plugin.desktop.in:6
 msgid "A plugin to query different dictionaries."
-msgstr "Бірнеше сөздіктен сұрау үшін плагині."
+msgstr "Бірнеше сөздіктен іздеуге арналған плагин."
 
 #: panel-plugin/xfce4-dict-plugin.c:238 panel-plugin/xfce4-dict-plugin.c:412
 #: src/xfce4-dict.c:200 lib/spell.c:242 lib/gui.c:544
@@ -47,7 +47,7 @@ msgstr "Сөздік сервері"
 
 #: panel-plugin/xfce4-dict-plugin.c:382 lib/prefs.c:347 lib/prefs.c:592
 msgid "Web Service"
-msgstr "Веб қызметі"
+msgstr "Веб-қызмет"
 
 #: panel-plugin/xfce4-dict-plugin.c:383 lib/prefs.c:355 lib/prefs.c:638
 msgid "Spell Checker"
@@ -63,7 +63,7 @@ msgstr "Берілген мәтінді Dict серверін қолданып �
 
 #: src/xfce4-dict.c:54
 msgid "Search the given text using a web-based search engine"
-msgstr "Берілген мәтінді Интернеттегі қызмет көмегімен іздеу"
+msgstr "Берілген мәтінді интернет қызметі арқылы іздеу"
 
 #: src/xfce4-dict.c:55
 msgid "Check the given text with a spell checker"
@@ -75,11 +75,11 @@ msgstr "Берілген мәтіннің анықтамасын үлкен ті
 
 #: src/xfce4-dict.c:57
 msgid "Start stand-alone application even if the panel plugin is loaded"
-msgstr "Панель плагині жүктелсе де, бөлек қолданбаны жөнелту"
+msgstr "Панель плагині жүктелсе де, бөлек қолданбаны іске қосу"
 
 #: src/xfce4-dict.c:58
 msgid "Grabs the PRIMARY selection content and uses it as search text"
-msgstr "НЕГІЗГІ мәтін ерекшелеуді бақылап, оны іздеу мәтіні ретінде қолданады"
+msgstr "PRIMARY таңдауындағы мәтінді алып, оны іздеу мәтіні ретінде қолдану"
 
 #: src/xfce4-dict.c:59
 msgid "Be verbose"
@@ -87,7 +87,7 @@ msgstr "Көбірек ақпаратты шығару"
 
 #: src/xfce4-dict.c:60
 msgid "Show version information"
-msgstr "Нұсқа ақпаратын көрсету"
+msgstr "Нұсқа туралы ақпаратты көрсету"
 
 #: src/xfce4-dict.c:133
 msgid "[TEXT]"
@@ -96,7 +96,7 @@ msgstr "[TEXT]"
 #: src/xfce4-dict.c:149
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr "Ақаулықтар жөнінде хабарлаңыз: <%s>."
+msgstr "Ақаулар туралы <%s> адресіне хабарлаңыз."
 
 #: src/xfce4-dict.desktop.in:6
 msgid "Dictionary Client"
@@ -104,7 +104,7 @@ msgstr "Сөздіктер клиенті"
 
 #: src/xfce4-dict.desktop.in:7
 msgid "A client program to query different dictionaries"
-msgstr "Әртүрлі сөздіктерден іздеу үшін клиент бағдарламасы"
+msgstr "Әртүрлі сөздіктен іздеуге арналған клиенттік бағдарлама"
 
 #: lib/spell.c:74
 msgid "Spell Checker Results:"
@@ -120,24 +120,24 @@ msgstr[1] "%d ұсыныс табылды."
 #: lib/spell.c:104
 #, c-format
 msgid "Suggestions for \"%s\" (%s):"
-msgstr "\"%s\" (%s) үшін ұсыныстар:"
+msgstr "«%s» (%s) үшін ұсыныстар:"
 
 #: lib/spell.c:121
 #, c-format
 msgid "\"%s\" is spelled correctly (%s)."
-msgstr "\"%s\" дұрыс жазылған (%s)."
+msgstr "«%s» дұрыс жазылған (%s)."
 
 #: lib/spell.c:133
 #, c-format
 msgid "No suggestions could be found for \"%s\" (%s)."
-msgstr "\"%s\" (%s) үшін ұсыныстар табылмады."
+msgstr "«%s» (%s) үшін ұсыныстар табылмады."
 
 #. translation hint:
 #. * Error while executing <spell command, e.g. "aspell"> (<error message>)
 #: lib/spell.c:163
 #, c-format
 msgid "Error while executing \"%s\" (%s)."
-msgstr "\"%s\" (%s) орындау қатесі."
+msgstr "«%s» (%s) орындау қатесі."
 
 #: lib/spell.c:201
 msgid "Please set the spell check command in the preferences dialog."
@@ -145,12 +145,12 @@ msgstr "Баптаулар терезесінде емлені тексеру к
 
 #: lib/spell.c:207
 msgid "Invalid input"
-msgstr "Енгізу қате"
+msgstr "Енгізу қатесі"
 
 #: lib/spell.c:246
 #, c-format
 msgid "Process failed (%s)"
-msgstr "Үрдіс сәтсіз (%s)"
+msgstr "Процесс сәтсіз аяқталды (%s)"
 
 #: lib/speedreader.c:74 lib/speedreader.c:696
 msgid "P_ause"
@@ -170,7 +170,7 @@ msgstr "Орындалуда"
 
 #: lib/speedreader.c:260
 msgid "Finished"
-msgstr "Аяқталған"
+msgstr "Аяқталды"
 
 #: lib/speedreader.c:261
 msgid "_Back"
@@ -199,7 +199,7 @@ msgstr "А_шу"
 #: lib/speedreader.c:556
 #, c-format
 msgid "The file '%s' could not be loaded."
-msgstr "'%s' файлын жүктеу мүмкін емес."
+msgstr "«%s» файлын жүктеу мүмкін емес."
 
 #: lib/speedreader.c:582
 #, c-format
@@ -212,11 +212,11 @@ msgstr[1] "(бір уақытта %d сөз көрсету)"
 msgid ""
 "This is an easy speed reading utility to help train you to read faster. It "
 "does this by flashing words at a rapid rate on the screen."
-msgstr "Бұл - сізді жылдам оқуға үйрететін қарапайым ғана қолданба. Ол осы мақсатын экранда сөздерді жылдам ауыстыру арқылы іске асырады."
+msgstr "Бұл қарапайым утилита жылдам оқуға жаттықтырады. Ол экранда сөздерді бірінен соң бірін жылдам көрсетеді."
 
 #: lib/speedreader.c:611
 msgid "_Words per Minute:"
-msgstr "М_инутына сөз:"
+msgstr "М_инутына сөз саны:"
 
 #: lib/speedreader.c:618
 msgid "_Mark Paragraphs"
@@ -235,20 +235,20 @@ msgid ""
 "Enter some text here you would like to read.\n"
 "\n"
 "Be relaxed and make yourself comfortable, then press Start to begin speed reading."
-msgstr "Оқығыңыз келетін мәтінді осында енгізіңіз.\n\nЫңғайлы орналасып алып, жылдам оқуды бастау үшін Бастау батырмасын басыңыз."
+msgstr "Оқығыңыз келетін мәтінді осында енгізіңіз.\n\nЫңғайланып отырып, жылдам оқуды бастау үшін «Бастау» батырмасын басыңыз."
 
 #: lib/speedreader.c:676
 msgid "Load the contents of a file"
-msgstr "Файл құрамасын жүктейді"
+msgstr "Файл мазмұнын жүктейді"
 
 #: lib/speedreader.c:681
 msgid ""
 "Clear the contents of the text field and paste the contents of the clipboard"
-msgstr "Мәтін өрісінің құрамасын тазартып, алмасу буферінің құрамасын кірістіреді"
+msgstr "Мәтін өрісінің мазмұнын тазартып, алмасу буферінің мазмұнын кірістіреді"
 
 #: lib/speedreader.c:685
 msgid "Clear the contents of the text field"
-msgstr "Мәтін өрісінің құрамасын тазартады"
+msgstr "Мәтін өрісінің мазмұнын тазартады"
 
 #: lib/speedreader.c:697
 msgid "_Start"
@@ -269,7 +269,7 @@ msgstr "Браузерді ашу мүмкін емес. Баптауларың�
 
 #: lib/common.c:245
 msgid "Invalid non-UTF8 input"
-msgstr "Қате UTF8 емес енгізу"
+msgstr "Енгізілген мәтін UTF-8 кодтауына сай емес"
 
 #: lib/common.c:626
 msgid "Error"
@@ -284,7 +284,7 @@ msgstr "ескерту"
 #: lib/dictd.c:341
 #, c-format
 msgid "Search \"%s\" using \"%s\""
-msgstr "\"%s\" іздеу, \"%s\" қолданып"
+msgstr "«%s» сөзін «%s» арқылы іздеу"
 
 #: lib/dictd.c:348
 msgid "Web Search:"
@@ -305,7 +305,7 @@ msgstr "Қате сөздік көрсетілген. Баптауларыңыз
 
 #: lib/dictd.c:392 lib/dictd.c:432 lib/dictd.c:811
 msgid "Unknown error while querying the server."
-msgstr "Серверді сұрау кезінде белгісіз қате орын алды."
+msgstr "Серверге сұрау жібергенде белгісіз қате орын алды."
 
 #: lib/dictd.c:407
 msgid "Dictionary Results:"
@@ -314,7 +314,7 @@ msgstr "Сөздік нәтижелері:"
 #: lib/dictd.c:410
 #, c-format
 msgid "No matches could be found for \"%s\"."
-msgstr "\"%s\" үшін сәйкестіктер табылмады."
+msgstr "«%s» үшін сәйкестіктер табылмады."
 
 #: lib/dictd.c:437
 #, c-format
@@ -330,16 +330,16 @@ msgstr "%s сұрау..."
 
 #: lib/dictd.c:709
 msgid "An error occurred while querying server information."
-msgstr "Сервер ақпаратын сұрау кезінде қате кетті."
+msgstr "Сервер туралы ақпаратты сұрағанда қате орын алды."
 
 #: lib/dictd.c:722
 #, c-format
 msgid "Server Information for \"%s\""
-msgstr "\"%s\" үшін сервер ақпараты"
+msgstr "«%s» үшін сервер ақпараты"
 
 #: lib/dictd.c:806
 msgid "The server doesn't offer any databases."
-msgstr "Сервер ешбір дерекқорды ұсынып тұрған жоқ."
+msgstr "Сервер ешбір дерекқор ұсынбайды."
 
 #: lib/gui.c:364
 msgid "Copy Link"
@@ -377,7 +377,7 @@ msgstr "_Көмек"
 
 #: lib/gui.c:750
 msgid "About"
-msgstr "Осы туралы"
+msgstr "Бағдарлама туралы"
 
 #: lib/gui.c:854
 msgid "Search with:"
@@ -385,7 +385,7 @@ msgstr "Көмегімен іздеу:"
 
 #: lib/gui.c:858
 msgid "_Dictionary Server"
-msgstr "Сөз_діктер сервері"
+msgstr "Сөз_дік сервері"
 
 #: lib/gui.c:865
 msgid "_Web Service"
@@ -401,7 +401,7 @@ msgstr "_LLM"
 
 #: lib/gui.c:1022
 msgid "A client program to query different dictionaries."
-msgstr "Әртүрлі сөздіктерден іздеу үшін клиент бағдарламасы."
+msgstr "Әртүрлі сөздіктен іздеуге арналған клиенттік бағдарлама."
 
 #: lib/gui.c:1026
 msgid "translator-credits"
@@ -449,7 +449,7 @@ msgstr "Википедия, еркін энциклопедия (EN)"
 
 #: lib/prefs.c:62
 msgid "Wiktionary, the free dictionary (EN)"
-msgstr "Викисөздік, еркін сөздігі (EN)"
+msgstr "Уикисөздік, еркін сөздік (EN)"
 
 #: lib/prefs.c:63
 msgid "Merriam-Webster Online Dictionary"
@@ -461,7 +461,7 @@ msgstr "Тазарту"
 
 #: lib/prefs.c:103
 msgid "You have chosen an invalid dictionary."
-msgstr "Сіз қате сөздікті таңдағансыз."
+msgstr "Жарамсыз сөздік таңдалды."
 
 #: lib/prefs.c:332
 msgid "General"
@@ -469,7 +469,7 @@ msgstr "Жалпы"
 
 #: lib/prefs.c:334
 msgid "<b>Default search method:</b>"
-msgstr "<b>Негізгі іздеу тәсілі:</b>"
+msgstr "<b>Бастапқы іздеу әдісі:</b>"
 
 #: lib/prefs.c:363
 msgid "Last used method"
@@ -529,7 +529,7 @@ msgstr "* (барлығын қолдану)"
 
 #: lib/prefs.c:513
 msgid "! (use all, stop after first match)"
-msgstr "! (барлығын қолдану, бірінші кездесуден кейін тоқтату)"
+msgstr "! (барлығын қолдану, алғашқы сәйкестік табылғанда тоқтау)"
 
 #: lib/prefs.c:594
 msgid "<b>Web search URL:</b>"
@@ -543,7 +543,7 @@ msgstr "URL:"
 msgid ""
 "Enter the URL of a web site which offers translation or dictionary services."
 " Use {word} as placeholder for the searched word."
-msgstr "Сөздіктер қызметін ұсынатын веб сайттың іздеу сілтемесін енгізіңіз. Ізделінетін сөз орнын {word} көмегімен көрсетіңіз."
+msgstr "Сөздік веб-сайтының іздеу сілтемесін енгізіңіз. Ізделетін сөздің орнын {word} арқылы белгілеңіз."
 
 #: lib/prefs.c:640
 msgid "Spell Check Program:"
@@ -553,7 +553,7 @@ msgstr "Емлені тексеру бағдарламасы:"
 msgid ""
 "<i>The spell check program can be 'enchant-2', 'aspell', 'ispell' or any other spell check program which is compatible to the ispell command.\n"
 "The icon shows whether the entered command exists.</i>"
-msgstr "<i>Емлені тексеру бағдарламасы 'enchant-2', 'aspell', 'ispell' немесе басқа да ispell командасымен үйлесімді емле тексеру бағдарламасы бола алады.\nТаңбаша енгізілген командасының бар-жоғын көрсетеді.</i>"
+msgstr "<i>«enchant-2», «aspell», «ispell» немесе ispell командасымен үйлесімді басқа емле тексеру бағдарламасын қолдануға болады.\nТаңбаша енгізілген команданың бар-жоғын көрсетеді.</i>"
 
 #: lib/prefs.c:734
 #, c-format
@@ -562,7 +562,7 @@ msgid ""
 "HTTPS is not supported.\n"
 "Services like ChatGPT or Gemini are not supported, and there are no plans to add support.\n"
 "The prompt must include a %s placeholder where the search term will be inserted."
-msgstr "Бұл Ollama немесе оның HTTP API интерфейсін іске асыратын кез келген қызметпен жұмыс істейді.\nHTTPS қолдау көрсетілмейді.\nChatGPT немесе Gemini сияқты қызметтерге қолдау көрсетілмейді және оны қосу жоспарланбаған.\nСұрау мәтінінде іздеу термині енгізілетін %s толтырғышы болуы тиіс."
+msgstr "Бұл мүмкіндік Ollama немесе оның HTTP API интерфейсін іске асыратын кез келген қызметпен жұмыс істейді.\nHTTPS хаттамасына қолдау көрсетілмейді.\nChatGPT немесе Gemini сияқты қызметтерге қолдау көрсетілмейді және мұндай қолдау жоспарланбаған.\nСұрау мәтінінде ізделетін терминнің орнын көрсететін %s толтырғышы болуы керек."
 
 #. model
 #: lib/prefs.c:763
@@ -576,4 +576,4 @@ msgstr "Сұрау мәтіні:"
 
 #: lib/prefs.c:792
 msgid "Reset"
-msgstr "Тастау"
+msgstr "Бастапқы күйге келтіру"
