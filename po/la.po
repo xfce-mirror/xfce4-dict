@@ -20,16 +20,16 @@ msgstr ""
 #: panel-plugin/xfce4-dict-plugin.desktop.in:5 src/xfce4-dict.desktop.in:5
 #: lib/gui.c:785 lib/prefs.c:300
 msgid "Dictionary"
-msgstr "Dictiōnarius"
+msgstr "Dictiōnārium"
 
 #: panel-plugin/xfce4-dict-plugin.desktop.in:6
 msgid "A plugin to query different dictionaries."
-msgstr "Insertum ut quaere differēns dictiōnāriī."
+msgstr "Īnsertum ad varia dictiōnāria cōnsulenda."
 
 #: panel-plugin/xfce4-dict-plugin.c:238 panel-plugin/xfce4-dict-plugin.c:412
 #: src/xfce4-dict.c:200 lib/spell.c:242 lib/gui.c:544
 msgid "Ready"
-msgstr "Parata"
+msgstr "Parātum"
 
 #: panel-plugin/xfce4-dict-plugin.c:315
 msgid "Look up a word"
@@ -42,7 +42,7 @@ msgstr "Vocābulum quaerendum"
 #. sub menus to toggle search mode
 #: panel-plugin/xfce4-dict-plugin.c:381 lib/prefs.c:339 lib/prefs.c:485
 msgid "Dictionary Server"
-msgstr "Servātor dictiōnāriī"
+msgstr "Servītor dictiōnāriōrum"
 
 #: panel-plugin/xfce4-dict-plugin.c:382 lib/prefs.c:347 lib/prefs.c:592
 msgid "Web Service"
@@ -50,7 +50,7 @@ msgstr "Servitium interrētiāle"
 
 #: panel-plugin/xfce4-dict-plugin.c:383 lib/prefs.c:355 lib/prefs.c:638
 msgid "Spell Checker"
-msgstr "Corrector orthographiae"
+msgstr "Corrēctor orthographiae"
 
 #: panel-plugin/xfce4-dict-plugin.c:402 lib/prefs.c:731
 msgid "LLM"
@@ -58,35 +58,35 @@ msgstr "LLM"
 
 #: src/xfce4-dict.c:53
 msgid "Search the given text using a Dict server(RFC 2229)"
-msgstr ""
+msgstr "Quaere textum datum per servītōrem DICT (RFC 2229)"
 
 #: src/xfce4-dict.c:54
 msgid "Search the given text using a web-based search engine"
-msgstr ""
+msgstr "Quaere textum datum per quaesītōrium interrētiāle"
 
 #: src/xfce4-dict.c:55
 msgid "Check the given text with a spell checker"
-msgstr ""
+msgstr "Īnspice textum datum per corrēctōrem orthographiae"
 
 #: src/xfce4-dict.c:56
 msgid "Generate the definition of the given text with a large language model"
-msgstr ""
+msgstr "Generā dēfīnītiōnem textūs datī per magnum exemplar linguae"
 
 #: src/xfce4-dict.c:57
 msgid "Start stand-alone application even if the panel plugin is loaded"
-msgstr ""
+msgstr "Incipe applicātiōnem per sē, etiam sī īnsertum tabulae onerātum est"
 
 #: src/xfce4-dict.c:58
 msgid "Grabs the PRIMARY selection content and uses it as search text"
-msgstr ""
+msgstr "Capit contenta sēlēctiōnis PRIMARY et ea prō textū quaerendō adhibet"
 
 #: src/xfce4-dict.c:59
 msgid "Be verbose"
-msgstr "Estō verbōsus"
+msgstr "Plūra ostende"
 
 #: src/xfce4-dict.c:60
 msgid "Show version information"
-msgstr "Ostende Infōrmātiōnem dē versiōne"
+msgstr "Ostende infōrmātiōnem dē versiōne"
 
 #: src/xfce4-dict.c:133
 msgid "[TEXT]"
@@ -95,52 +95,52 @@ msgstr "[TEXTUS]"
 #: src/xfce4-dict.c:149
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr "Quaesō, vitia ad <%s> nūntiā."
+msgstr "Quaesō, menda ad <%s> nūntiā."
 
 #: src/xfce4-dict.desktop.in:6
 msgid "Dictionary Client"
-msgstr "Dictiōnarius clientus"
+msgstr "Programma cliēns dictiōnāriōrum"
 
 #: src/xfce4-dict.desktop.in:7
 msgid "A client program to query different dictionaries"
-msgstr ""
+msgstr "Programma cliēns ad varia dictiōnāria cōnsulenda"
 
 #: lib/spell.c:74
 msgid "Spell Checker Results:"
-msgstr "Responsi Correctoris orthographiārum:"
+msgstr "Respōnsa corrēctōris orthographiae:"
 
 #: lib/spell.c:100
 #, c-format
 msgid "%d suggestion found."
 msgid_plural "%d suggestions found."
-msgstr[0] "%d suāsiō inventae sunt."
-msgstr[1] "%d suāsiōnēs inventae sunt."
+msgstr[0] "%d verbum prōpositum inventum est."
+msgstr[1] "%d verba prōposita inventa sunt."
 
 #: lib/spell.c:104
 #, c-format
 msgid "Suggestions for \"%s\" (%s):"
-msgstr "suāsiōnēs pro \"%s\" (%s):"
+msgstr "Verba prōposita prō \"%s\" (%s):"
 
 #: lib/spell.c:121
 #, c-format
 msgid "\"%s\" is spelled correctly (%s)."
-msgstr "\"%s\" recta orthographia (%s)."
+msgstr "\"%s\" rēctē scrīptum est (%s)."
 
 #: lib/spell.c:133
 #, c-format
 msgid "No suggestions could be found for \"%s\" (%s)."
-msgstr "Nūllus suāsiō invenit prō \"%s\" (%s)."
+msgstr "Nūlla verba prōposita prō \"%s\" (%s) inventa sunt."
 
 #. translation hint:
 #. * Error while executing <spell command, e.g. "aspell"> (<error message>)
 #: lib/spell.c:163
 #, c-format
 msgid "Error while executing \"%s\" (%s)."
-msgstr "Error cum exsequitur \"%s\" (%s)."
+msgstr "Error in iussō \"%s\" exsequendō (%s)."
 
 #: lib/spell.c:201
 msgid "Please set the spell check command in the preferences dialog."
-msgstr ""
+msgstr "Quaesō, cōnstitue iussum ad orthographiam probandam in dialōgō optiōnum."
 
 #: lib/spell.c:207
 msgid "Invalid input"
@@ -149,11 +149,11 @@ msgstr "Invalidus ingressus"
 #: lib/spell.c:246
 #, c-format
 msgid "Process failed (%s)"
-msgstr "Processus nōn potuit (%s)"
+msgstr "Processus nōn successit (%s)"
 
 #: lib/speedreader.c:74 lib/speedreader.c:696
 msgid "P_ause"
-msgstr "_Intervallus"
+msgstr "Inter_mitte"
 
 #: lib/speedreader.c:75
 msgid "_Resume"
@@ -161,15 +161,15 @@ msgstr "_Perge"
 
 #: lib/speedreader.c:249 lib/speedreader.c:698
 msgid "S_top"
-msgstr "_Sto"
+msgstr "Sist_e"
 
 #: lib/speedreader.c:257
 msgid "Running"
-msgstr "Currēns"
+msgstr "Currit"
 
 #: lib/speedreader.c:260
 msgid "Finished"
-msgstr "Fināvīt"
+msgstr "Lectiō perācta est"
 
 #: lib/speedreader.c:261
 msgid "_Back"
@@ -177,15 +177,15 @@ msgstr "_Redī"
 
 #: lib/speedreader.c:269
 msgid "Speed Reader"
-msgstr "lector celeriter"
+msgstr "Lectiō celeris"
 
 #: lib/speedreader.c:370
 msgid "You must enter a text."
-msgstr "Textum scribere debēs."
+msgstr "Textum scrībere dēbēs."
 
 #: lib/speedreader.c:527
 msgid "Choose a file to load"
-msgstr "Sēlige plicam ut legias"
+msgstr "Sēlige plicam legendam"
 
 #: lib/speedreader.c:530
 msgid "_Cancel"
@@ -198,24 +198,24 @@ msgstr "_Aperi"
 #: lib/speedreader.c:556
 #, c-format
 msgid "The file '%s' could not be loaded."
-msgstr "Plicam %s legere nōn potuit."
+msgstr "Plica '%s' legī nōn potuit."
 
 #: lib/speedreader.c:582
 #, c-format
 msgid "(display %d word at a time)"
 msgid_plural "(display %d words at a time)"
-msgstr[0] "(Ostende %d verbum ūnā vice)"
-msgstr[1] "(Ostende %d verba ūnā vice)"
+msgstr[0] "(ostende %d verbum ūnā vice)"
+msgstr[1] "(ostende %d verba ūnā vice)"
 
 #: lib/speedreader.c:606
 msgid ""
 "This is an easy speed reading utility to help train you to read faster. It "
 "does this by flashing words at a rapid rate on the screen."
-msgstr "Haec est applicātiō simplex quae tē adiuvat ut celerius legās. Hoc facit verba celeriter in scrīniō ostendendō."
+msgstr "Hoc est īnstrūmentum simplex ut celerius legere discās. Verba celeriter in scrīniō ostendit."
 
 #: lib/speedreader.c:611
 msgid "_Words per Minute:"
-msgstr "_Verba per minutam:"
+msgstr "_Verba per minūtam:"
 
 #: lib/speedreader.c:618
 msgid "_Mark Paragraphs"
@@ -223,11 +223,11 @@ msgstr "_Signā paragraphōs"
 
 #: lib/speedreader.c:625
 msgid "Word _Grouping:"
-msgstr "_Congregātiō verbōrum:"
+msgstr "Co_ngregātiō verbōrum:"
 
 #: lib/speedreader.c:642
 msgid "_Font Size:"
-msgstr "_Magnitūdio Typi:"
+msgstr "Magnitūdō _typī:"
 
 #: lib/speedreader.c:663
 msgid ""
@@ -238,16 +238,16 @@ msgstr "Scribe hīc textum quem legere velīs.\n\nQuiēsce et commodē sede, dei
 
 #: lib/speedreader.c:676
 msgid "Load the contents of a file"
-msgstr "Lege contentum plicae"
+msgstr "Lege contenta plicae"
 
 #: lib/speedreader.c:681
 msgid ""
 "Clear the contents of the text field and paste the contents of the clipboard"
-msgstr ""
+msgstr "Vacuā locum textūs et inclūde contenta latibulī"
 
 #: lib/speedreader.c:685
 msgid "Clear the contents of the text field"
-msgstr ""
+msgstr "Vacuā locum textūs"
 
 #: lib/speedreader.c:697
 msgid "_Start"
@@ -260,15 +260,15 @@ msgstr "_Claude"
 
 #: lib/common.c:195
 msgid "The search URL is empty. Please check your preferences."
-msgstr ""
+msgstr "URL quaestiōnis deest. Quaesō, īnspice optiōnēs."
 
 #: lib/common.c:201
 msgid "Browser could not be opened. Please check your preferences."
-msgstr ""
+msgstr "Nāvigātor interrētiālis aperīrī nōn potuit. Quaesō, īnspice optiōnēs."
 
 #: lib/common.c:245
 msgid "Invalid non-UTF8 input"
-msgstr "ingressus invalidus nōn-UTF8"
+msgstr "Ingressus invalidus: nōn UTF8"
 
 #: lib/common.c:626
 msgid "Error"
@@ -283,37 +283,37 @@ msgstr "monitum"
 #: lib/dictd.c:341
 #, c-format
 msgid "Search \"%s\" using \"%s\""
-msgstr "Quaere \"%s\" adhibitur \"%s\""
+msgstr "Quaere \"%s\" per \"%s\""
 
 #: lib/dictd.c:348
 msgid "Web Search:"
-msgstr "Quaere interrētem:"
+msgstr "Quaestiō interrētiālis:"
 
 #: lib/dictd.c:371 lib/dictd.c:679 lib/dictd.c:688 lib/dictd.c:777
 #: lib/dictd.c:786
 msgid "Could not connect to server."
-msgstr "serātorem coniungare nōn potuit."
+msgstr "Cum servītōre coniungī nōn potuit."
 
 #: lib/dictd.c:377
 msgid "The server is not ready."
-msgstr "Servātor nōn paratus est."
+msgstr "Servītor nōn parātus est."
 
 #: lib/dictd.c:384
 msgid "Invalid dictionary specified. Please check your preferences."
-msgstr "invalidum dictiōnarium indicat. Quaesō, ispecta tuās optiōnēs."
+msgstr "Dictiōnārium invalidum indicātum est. Quaesō, īnspice optiōnēs."
 
 #: lib/dictd.c:392 lib/dictd.c:432 lib/dictd.c:811
 msgid "Unknown error while querying the server."
-msgstr "Ignōtus error dum quaere servātorem."
+msgstr "Error ignōtus dum servītor cōnsulitur."
 
 #: lib/dictd.c:407
 msgid "Dictionary Results:"
-msgstr "Responsus Dictiōnariī:"
+msgstr "Respōnsa dictiōnāriī:"
 
 #: lib/dictd.c:410
 #, c-format
 msgid "No matches could be found for \"%s\"."
-msgstr "\"%s\" nōn congruitur."
+msgstr "Nihil congruēns prō \"%s\" inventum est."
 
 #: lib/dictd.c:437
 #, c-format
@@ -325,24 +325,24 @@ msgstr[1] "%d dēfīnītiōnēs inventae sunt."
 #: lib/dictd.c:650
 #, c-format
 msgid "Querying %s..."
-msgstr "Quaerit %s..."
+msgstr "Cōnsulitur %s..."
 
 #: lib/dictd.c:709
 msgid "An error occurred while querying server information."
-msgstr ""
+msgstr "Error ortus est dum infōrmātiōnēs dē servītōre quaeruntur."
 
 #: lib/dictd.c:722
 #, c-format
 msgid "Server Information for \"%s\""
-msgstr "Inforātiō servātōris prō \"%s\""
+msgstr "Infōrmātiōnēs dē servītōre \"%s\""
 
 #: lib/dictd.c:806
 msgid "The server doesn't offer any databases."
-msgstr ""
+msgstr "Servītor nūlla datōrum receptācula praebet."
 
 #: lib/gui.c:364
 msgid "Copy Link"
-msgstr "Duplica ligāminās"
+msgstr "Duplicā vinculum"
 
 #: lib/gui.c:374
 msgid "Search"
@@ -350,7 +350,7 @@ msgstr "Quaere"
 
 #: lib/gui.c:595
 msgid "F_ind"
-msgstr ""
+msgstr "_Invenī"
 
 #. File Menu
 #: lib/gui.c:697
@@ -359,7 +359,7 @@ msgstr "_Plica"
 
 #: lib/gui.c:704 lib/gui.c:830
 msgid "Speed _Reader"
-msgstr "Celeriter _Lector"
+msgstr "Lectiō ce_leris"
 
 #: lib/gui.c:719
 msgid "_Preferences"
@@ -367,7 +367,7 @@ msgstr "_Optiōnēs"
 
 #: lib/gui.c:733 lib/gui.c:842
 msgid "_Quit"
-msgstr "_Exi"
+msgstr "_Exī"
 
 #. Help Menu
 #: lib/gui.c:743
@@ -376,15 +376,15 @@ msgstr "Au_xilium"
 
 #: lib/gui.c:750
 msgid "About"
-msgstr "Dē"
+msgstr "Dē hāc applicātiōne"
 
 #: lib/gui.c:854
 msgid "Search with:"
-msgstr "Quaere cum:"
+msgstr "Quaere per:"
 
 #: lib/gui.c:858
 msgid "_Dictionary Server"
-msgstr "Servātor _dictiōnāriī"
+msgstr "Servītor _dictiōnāriōrum"
 
 #: lib/gui.c:865
 msgid "_Web Service"
@@ -392,7 +392,7 @@ msgstr "_Servitium interrētiāle"
 
 #: lib/gui.c:873
 msgid "_Spell Checker"
-msgstr "_Corrector orthographiae"
+msgstr "_Corrēctor orthographiae"
 
 #: lib/gui.c:881
 msgid "_LLM"
@@ -400,7 +400,7 @@ msgstr "_LLM"
 
 #: lib/gui.c:1022
 msgid "A client program to query different dictionaries."
-msgstr ""
+msgstr "Programma cliēns ad varia dictiōnāria cōnsulenda."
 
 #: lib/gui.c:1026
 msgid "translator-credits"
@@ -408,7 +408,7 @@ msgstr "Richard Neville <aslanmane@protonmail.com> MMXXVI"
 
 #: lib/gui.c:1029
 msgid "Xfce4 Dictionary"
-msgstr "Xfce Dictiōnarius"
+msgstr "Dictiōnārium Xfce4"
 
 #: lib/prefs.c:53
 msgid "dict.leo.org - German <-> English"
@@ -420,19 +420,19 @@ msgstr "dict.leo.org - Germānica ↔ Gallica"
 
 #: lib/prefs.c:55
 msgid "dict.leo.org - German <-> Spanish"
-msgstr "dict.leo.org - Germānica ↔ Hispanica"
+msgstr "dict.leo.org - Germānica ↔ Hispānica"
 
 #: lib/prefs.c:56
 msgid "dict.leo.org - German <-> Italian"
-msgstr "dict.leo.org - Germānica ↔ Italia"
+msgstr "dict.leo.org - Germānica ↔ Ītalica"
 
 #: lib/prefs.c:57
 msgid "dict.leo.org - German <-> Chinese"
-msgstr "dict.leo.org - Germānica ↔ Sinicia"
+msgstr "dict.leo.org - Germānica ↔ Sīnēnsis"
 
 #: lib/prefs.c:58
 msgid "dict.cc - Dictionary"
-msgstr "dict.cc - Dictiōnarius"
+msgstr "dict.cc - Dictiōnārium"
 
 #: lib/prefs.c:59
 msgid "Dictionary.com"
@@ -452,27 +452,27 @@ msgstr "Victionārium, dictiōnārium līberum (EN)"
 
 #: lib/prefs.c:63
 msgid "Merriam-Webster Online Dictionary"
-msgstr "Merriam-Webster Dictiōnarius interete"
+msgstr "Dictiōnārium interrētiāle Merriam-Webster"
 
 #: lib/prefs.c:64
 msgid "Clear"
-msgstr "Purgā"
+msgstr "Vacuā"
 
 #: lib/prefs.c:103
 msgid "You have chosen an invalid dictionary."
-msgstr "Dictiōnārium invalidum sēligāvīs."
+msgstr "Dictiōnārium invalidum sēlēgistī."
 
 #: lib/prefs.c:332
 msgid "General"
-msgstr "Generalis"
+msgstr "Generālia"
 
 #: lib/prefs.c:334
 msgid "<b>Default search method:</b>"
-msgstr ""
+msgstr "<b>Modus quaestiōnis praedēsignātus:</b>"
 
 #: lib/prefs.c:363
 msgid "Last used method"
-msgstr ""
+msgstr "Modus novissimē adhibitus"
 
 #: lib/prefs.c:371
 msgid "<b>Colors:</b>"
@@ -480,59 +480,59 @@ msgstr "<b>Colorēs:</b>"
 
 #: lib/prefs.c:377
 msgid "Links:"
-msgstr "Ligāminae:"
+msgstr "Vincula:"
 
 #: lib/prefs.c:378
 msgid "Phonetics:"
-msgstr "Phōnētica:"
+msgstr "Nōtātiō phōnētica:"
 
 #: lib/prefs.c:379
 msgid "Spelled correctly:"
-msgstr "Orthographia recte:"
+msgstr "Verba rēctē scrīpta:"
 
 #: lib/prefs.c:380
 msgid "Spelled incorrectly:"
-msgstr "Orthographiae pravae:"
+msgstr "Verba prāvē scrīpta:"
 
 #: lib/prefs.c:431
 msgid "<b>Panel Text Field:</b>"
-msgstr ""
+msgstr "<b>Locus textūs tabulae:</b>"
 
 #: lib/prefs.c:437
 msgid "Show text field in the panel"
-msgstr ""
+msgstr "Ostende locum textūs in tabulā"
 
 #. panel entry size
 #: lib/prefs.c:444
 msgid "Text field size:"
-msgstr ""
+msgstr "Magnitūdō locī textūs:"
 
 #. server address
 #: lib/prefs.c:488 lib/prefs.c:743
 msgid "Server:"
-msgstr "Servātor:"
+msgstr "Servītor:"
 
 #. server port
 #: lib/prefs.c:498 lib/prefs.c:753
 msgid "Server Port:"
-msgstr "Porta servātōris:"
+msgstr "Porta servītōris:"
 
 #. dictionary
 #: lib/prefs.c:508 lib/prefs.c:664
 msgid "Dictionary:"
-msgstr "Dictiōnarius:"
+msgstr "Dictiōnārium:"
 
 #: lib/prefs.c:511
 msgid "* (use all)"
-msgstr "* (adhibe omnēs)"
+msgstr "* (adhibe omnia)"
 
 #: lib/prefs.c:513
 msgid "! (use all, stop after first match)"
-msgstr ""
+msgstr "! (adhibe omnia, dēsine ubi prīmum quid congruēns inventum est)"
 
 #: lib/prefs.c:594
 msgid "<b>Web search URL:</b>"
-msgstr ""
+msgstr "<b>URL quaestiōnis interrētiālis:</b>"
 
 #: lib/prefs.c:599
 msgid "URL:"
@@ -542,17 +542,17 @@ msgstr "URL:"
 msgid ""
 "Enter the URL of a web site which offers translation or dictionary services."
 " Use {word} as placeholder for the searched word."
-msgstr ""
+msgstr "Īnsere URL situs interrētiālis quī servitia trāductiōnis vel dictiōnāriī praebet. Adhibe {word} prō verbō quod quaeris."
 
 #: lib/prefs.c:640
 msgid "Spell Check Program:"
-msgstr "Programmata Correctoris orthographiārum:"
+msgstr "Programma ad orthographiam probandam:"
 
 #: lib/prefs.c:657
 msgid ""
 "<i>The spell check program can be 'enchant-2', 'aspell', 'ispell' or any other spell check program which is compatible to the ispell command.\n"
 "The icon shows whether the entered command exists.</i>"
-msgstr ""
+msgstr "<i>Programma ad orthographiam probandam potest esse 'enchant-2', 'aspell', 'ispell' vel aliud programma quod cum iussō ispell congruit.\nĪcōn indicat utrum iussum īnsertum exsistat necne.</i>"
 
 #: lib/prefs.c:734
 #, c-format
@@ -561,17 +561,17 @@ msgid ""
 "HTTPS is not supported.\n"
 "Services like ChatGPT or Gemini are not supported, and there are no plans to add support.\n"
 "The prompt must include a %s placeholder where the search term will be inserted."
-msgstr "Hoc cum Ollama aut quōlibet servitiō quod eius API HTTP adhibet operātur.\n\nHTTPS nōn sustinētur.\n\nServitia ut ChatGPT aut Gemini nōn sustinentur, neque cōnsilium est ea in futūrō sustinēre.\n\nMandātum locum %s continēre dēbet, quō vocābulum quaerendum inserētur."
+msgstr "Hoc cum Ollama aut quōlibet servitiō quod idem API HTTP praebet operātur.\nHTTPS nōn sustinētur.\nServitia ut ChatGPT aut Gemini nōn sustinentur, neque cōnsilium est ea sustinēre.\nMandātum signum %s continēre dēbet, cuius locō vocābulum quaerendum inserētur."
 
 #. model
 #: lib/prefs.c:763
 msgid "Model:"
-msgstr "Specimen:"
+msgstr "Exemplar:"
 
 #. prompt
 #: lib/prefs.c:773
 msgid "Prompt:"
-msgstr "Prompta:"
+msgstr "Mandātum:"
 
 #: lib/prefs.c:792
 msgid "Reset"
