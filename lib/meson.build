@@ -46,6 +46,7 @@ libdict = static_library(
     glib,
     gthread,
     gtk,
+    libxfce4panel,
     libxfce4ui,
     libxfce4util,
   ],

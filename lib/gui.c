@@ -28,6 +28,7 @@
 
 #include <gtk/gtk.h>
 #include <gdk/gdkkeysyms.h>
+#include <libxfce4panel/libxfce4panel.h>
 #include <libxfce4util/libxfce4util.h>
 
 #include "common.h"
@@ -1013,18 +1014,34 @@ void dict_gui_about_dialog(GtkWidget *widget, DictData *dd)
                             "André Miranda <andreldm@xfce.org>",
                             NULL };
 
-	gtk_show_about_dialog(GTK_WINDOW(dd->window),
-		"destroy-with-parent", TRUE,
-		"authors", authors,
-		"comments", _("A client program to query different dictionaries."),
-		"copyright", "Copyright \302\251 2006-" COPYRIGHT_YEAR " Xfce Development Team",
-		"website", "https://docs.xfce.org/apps/xfce4-dict/start",
-		"logo-icon-name", "org.xfce.Dictionary",
-		"translator-credits", _("translator-credits"),
-		"license", XFCE_LICENSE_GPL,
-		"version", VERSION_FULL,
-		"program-name", _("Xfce4 Dictionary"),
-		  NULL);
+#if LIBXFCE4PANEL_CHECK_VERSION(4, 21, 4)
+	if (XFCE_IS_PANEL_PLUGIN(widget))
+		xfce_panel_gtk_show_about_dialog(
+			"destroy-with-parent", TRUE,
+			"authors", authors,
+			"comments", _("A client program to query different dictionaries."),
+			"copyright", "Copyright \302\251 2006-" COPYRIGHT_YEAR " Xfce Development Team",
+			"website", "https://docs.xfce.org/apps/xfce4-dict/start",
+			"logo-icon-name", "org.xfce.Dictionary",
+			"translator-credits", _("translator-credits"),
+			"license", XFCE_LICENSE_GPL,
+			"version", VERSION_FULL,
+			"program-name", _("Xfce4 Dictionary"),
+			NULL);
+	else
+#endif
+		gtk_show_about_dialog(GTK_WINDOW(dd->window),
+			"destroy-with-parent", TRUE,
+			"authors", authors,
+			"comments", _("A client program to query different dictionaries."),
+			"copyright", "Copyright \302\251 2006-" COPYRIGHT_YEAR " Xfce Development Team",
+			"website", "https://docs.xfce.org/apps/xfce4-dict/start",
+			"logo-icon-name", "org.xfce.Dictionary",
+			"translator-credits", _("translator-credits"),
+			"license", XFCE_LICENSE_GPL,
+			"version", VERSION_FULL,
+			"program-name", _("Xfce4 Dictionary"),
+			NULL);
 }
 
 
